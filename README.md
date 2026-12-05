@@ -19,6 +19,8 @@ A clean SwiftUI profile screen built as part of the Swift 6 and SwiftUI course.
 
 ## Screenshot
 
+![Profile Card APP ScreenShot](ss/profilecard.png)
+
 Add your Simulator screenshot here.
 
 ## Course Submission Checklist
